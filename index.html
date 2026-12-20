@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js" data-focus="net">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rama Almer Felix · Senior Software Engineer</title>
+  <meta name="description" content="Rama Almer Felix — Senior Software Engineer building enterprise and distributed systems with C#/.NET, Java, Kafka and Oracle. Selected projects, experience and skills.">
+  <meta name="author" content="Rama Almer Felix">
+  <link rel="canonical" href="https://quenzvezda.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://quenzvezda.github.io/">
+  <meta property="og:title" content="Rama Almer Felix · Senior Software Engineer">
+  <meta property="og:description" content="Enterprise applications, distributed systems and high-volume data processing in C#/.NET and Java.">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#0b0d11">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d11'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='ui-monospace,Consolas,monospace' font-size='34' font-weight='700' fill='%239d8cff'%3ER%3C/text%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) { document.documentElement.setAttribute("data-theme", "dark"); }
+      var f = new URLSearchParams(location.search).get("focus");
+      if (f === "fullstack" || f === "fs" || f === "full-stack") document.documentElement.setAttribute("data-focus", "fullstack");
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rama Almer Felix",
+    "jobTitle": "Senior Software Engineer",
+    "url": "https://quenzvezda.github.io/",
+    "sameAs": ["https://github.com/quenzvezda", "https://www.linkedin.com/in/ramaalmerfelix/"],
+    "alumniOf": "Universitas Komputer Indonesia",
+    "knowsAbout": ["C#", ".NET", "Java", "Spring Boot", "Apache Kafka", "Oracle", "Angular", "React", "Distributed Systems", "Domain-Driven Design"]
+  }
+  </script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Zm0 .5 9 6.5L21 7"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-pr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm0 0v3a3 3 0 0 1-3 3H6m0 0a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Rama Almer Felix — home">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>~/<b>quenzvezda</b></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects" class="keep">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="keep">Contact</a>
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle light and dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="container hero-grid">
+        <div>
+          <div class="focus-switch" role="group" aria-label="Choose the profile focus">
+            <button type="button" data-focus-btn="net" aria-pressed="true">Backend · .NET</button>
+            <button type="button" data-focus-btn="fullstack" aria-pressed="false">Full-Stack</button>
+          </div>
+
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>Senior Software Engineer · Indonesia</p>
+          <h1 id="hero-name">Rama Almer Felix</h1>
+
+          <p class="role" data-only="net">I build <em>backend and distributed systems</em> in C#/.NET and Java.</p>
+          <p class="role" data-only="fullstack">I build <em>full-stack enterprise applications</em>, from Angular and React to .NET and Java back ends.</p>
+
+          <p class="summary" data-only="net">
+            5+ years designing enterprise applications, backend integrations and high-volume data processing pipelines.
+            I work with Domain-Driven Design, Clean Architecture, Kafka and asynchronous processing, and I care about
+            database performance, observability and software that stays maintainable in production.
+          </p>
+          <p class="summary" data-only="fullstack">
+            5+ years architecting and shipping enterprise applications across banking, regulatory reporting and ERP.
+            I own features end to end, from the user interface and API design to database optimization, system integration
+            and deployment on cloud and on-premise infrastructure.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#projects">View projects <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn" href="https://github.com/quenzvezda" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/ramaalmerfelix/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="profile-card" aria-label="Profile summary">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>profile.md</span></div>
+          <dl>
+            <dt>role</dt>
+            <dd>Senior Software Engineer @ BNI</dd>
+
+            <dt>building</dt>
+            <dd data-only="net">.NET 10 regulatory reporting platform on Red Hat OpenShift</dd>
+            <dd data-only="fullstack">.NET 10 + Angular regulatory reporting platform on OpenShift</dd>
+
+            <dt>stack</dt>
+            <dd data-only="net">C# · .NET · Java · Oracle · Kafka</dd>
+            <dd data-only="fullstack">Angular · React · TypeScript · .NET · Java</dd>
+
+            <dt>practice</dt>
+            <dd>DDD · Clean Architecture · Event-driven</dd>
+
+            <dt>domains</dt>
+            <dd>Banking · Regulatory reporting · ERP</dd>
+          </dl>
+          <p class="prompt" aria-hidden="true"><b>$</b> open --to <span data-only="net">backend-roles</span><span data-only="fullstack">full-stack-roles</span> <span class="cursor"></span></p>
+        </div>
+      </div>
+
+      <div class="container" style="margin-top:48px">
+        <div class="metrics reveal" aria-label="Selected results">
+          <div class="metric">
+            <div class="value">88<small>%</small></div>
+            <p class="label">faster batch processing: 94 → 11 min for 94,922 transactions</p>
+          </div>
+          <div class="metric">
+            <div class="value">~100<small>GB</small></div>
+            <p class="label">projected Oracle storage saved over five years</p>
+          </div>
+          <div class="metric">
+            <div class="value">~30<small>%</small></div>
+            <p class="label">fewer recurring production incidents in ERP modules</p>
+          </div>
+          <div class="metric">
+            <div class="value">200K<small>+</small></div>
+            <p class="label">production records fixed after an encoding root-cause analysis</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">01 / projects</p>
+            <h2 id="projects-title">Selected projects</h2>
+            <p>Personal and open-source work. Each card links to the code, and to a live version where one exists.</p>
+          </div>
+          <a class="side-link" href="https://github.com/quenzvezda?tab=repositories" target="_blank" rel="noopener">all repositories →</a>
+        </div>
+
+        <div class="projects" data-projects>
+
+          <!-- Baton -->
+          <article class="project reveal" data-order-net="1" data-order-fs="4">
+            <div class="project-top">
+              <span class="path"><span class="lang-dot" style="--c:#178600"></span>quenzvezda/baton</span>
+              <span class="badge">v1 complete</span>
+            </div>
+            <h3>Baton</h3>
+            <p class="tagline">Workflow engine and automations platform for .NET, coordinated through PostgreSQL alone.</p>
+            <ul class="points">
+              <li>Workflows are <strong>versioned C# DAGs</strong>, validated at startup and registered by graph hash; triggers via cron, Run now and HMAC-signed webhooks.</li>
+              <li><strong>Fenced leases</strong> with monotonic tokens reject results from stale workers; retries with backoff, timeouts and cooperative cancellation.</li>
+              <li>Queue, leases and wake-ups (<code>LISTEN/NOTIFY</code>) live in PostgreSQL; replicas elect singleton loops with advisory locks, agents pull work over gRPC.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies"><li>.NET 10</li><li>gRPC</li><li>PostgreSQL</li><li>Blazor</li><li>OIDC</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/quenzvezda/baton" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+          <!-- Telemetrix -->
+          <article class="project reveal" data-order-net="2" data-order-fs="6">
+            <div class="project-top">
+              <span class="path"><span class="lang-dot" style="--c:#178600"></span>quenzvezda/Telemetrix</span>
+              <span class="badge">in development</span>
+            </div>
+            <h3>Telemetrix</h3>
+            <p class="tagline">Industrial telemetry pipeline, from plant signals to time-series insights.</p>
+            <ul class="points">
+              <li>OPC UA and MQTT ingestion through an edge bridge with a <strong>durable SQLite buffer</strong> and replay after connectivity loss.</li>
+              <li>Kafka streaming into TimescaleDB with <strong>idempotent bulk writes</strong>, quality checks, gap reporting and a dead-letter path.</li>
+              <li>Health endpoints, correlated JSON logs, OpenTelemetry metrics and Grafana dashboards; Testcontainers integration tests in CI.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies"><li>.NET 10</li><li>Kafka</li><li>OPC UA</li><li>MQTT</li><li>TimescaleDB</li><li>Grafana</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/quenzvezda/Telemetrix" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+          <!-- HARscope -->
+          <article class="project reveal" data-order-net="3" data-order-fs="7">
+            <div class="project-top">
+              <span class="path"><span class="lang-dot" style="--c:#178600"></span>quenzvezda/HARscope</span>
+              <span class="badge">v0.3.0</span>
+            </div>
+            <h3>HARscope</h3>
+            <p class="tagline">Local MCP server that lets AI agents investigate HTTP Archive captures token-efficiently.</p>
+            <ul class="points">
+              <li>Ten tools built around <strong>progressive disclosure</strong>: overview, timeline, search, one entry, then part of a body, each with bounded output.</li>
+              <li>Path guard restricted to a HAR root, and <strong>redaction</strong> of sensitive headers, cookies and query values.</li>
+              <li>Core library independent of the MCP host, LRU capture cache with change detection, JSONPath body queries and capture diffs.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies"><li>.NET 10</li><li>MCP</li><li>AI agents</li><li>Developer tools</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/quenzvezda/HARscope" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+          <!-- Lajur -->
+          <article class="project reveal" data-order-net="4" data-order-fs="1">
+            <div class="project-top">
+              <span class="path"><span class="lang-dot" style="--c:#178600"></span>quenzvezda/lajur</span>
+              <span class="badge live">live</span>
+            </div>
+            <h3>Lajur</h3>
+            <p class="tagline">Personal finance with an offline-first Android app and a web app, where your Excel workbook stays the source of truth.</p>
+            <ul class="points">
+              <li>Self-hosted <strong>ASP.NET Core API</strong> backing both an Android client and a web interface.</li>
+              <li><strong>Offline-first</strong> entry on Android that synchronizes when a connection returns, plus on-device receipt scanning.</li>
+              <li>Each account keeps annual macro-enabled <code>.xlsm</code> workbooks whose formulas, reports and macros are preserved and exportable.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies"><li>C#</li><li>ASP.NET Core</li><li>Android</li><li>Web</li><li>Excel</li></ul>
+            <div class="project-links">
+              <a href="https://lajur.solusi-program.online" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ext"/></svg>Live</a>
+              <a href="https://github.com/quenzvezda/lajur" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+              <a href="https://github.com/quenzvezda/lajur/releases/latest" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-download"/></svg>Android APK</a>
+            </div>
+          </article>
+
+          <!-- Solusi ERP -->
+          <article class="project reveal" data-order-net="5" data-order-fs="2">
+            <div class="project-top">
+              <span class="path"><span class="lang-dot" style="--c:#b07219"></span>quenzvezda/solusi-erp</span>
+              <span class="badge live">live</span>
+            </div>
+            <h3>Solusi Program ERP</h3>
+            <p class="tagline">Full-stack ERP platform integrating accounting, procurement, accounts payable, inventory and documents.</p>
+            <ul class="points">
+              <li>Financial <strong>posting workflows</strong> from procurement and payables into the general ledger.</li>
+              <li><strong>FIFO-based inventory valuation</strong> and document management across modules.</li>
+              <li>Automated tests and a CI/CD pipeline deploying to <strong>Oracle Cloud Infrastructure</strong>.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>Thymeleaf</li><li>Tabler</li><li>OCI</li></ul>
+            <div class="project-links">
+              <a href="https://app.solusi-program.online/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ext"/></svg>Live</a>
+              <a href="https://github.com/quenzvezda/solusi-erp" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+          <!-- Tokopaedi -->
+          <article class="project reveal" data-order-net="6" data-order-fs="3">
+            <div class="project-top">
+              <span class="path"><span class="lang-dot" style="--c:#b07219"></span>quenzvezda/tokopaedi-ecommerce</span>
+              <span class="badge">microservices</span>
+            </div>
+            <h3>Tokopaedi</h3>
+            <p class="tagline">E-commerce system on Java microservices with a contract-first React front end.</p>
+            <ul class="points">
+              <li>Spring Cloud Gateway and Eureka in front of auth, IAM, profile, catalog and inventory services, each with <strong>clean-architecture layering</strong>.</li>
+              <li>Catalog events published to Kafka via a <strong>transactional outbox</strong>; consumers ack per record with retries and a dead-letter topic.</li>
+              <li>React + TypeScript client generated from OpenAPI with <strong>Zod response validation</strong>, MSW mocks and Playwright E2E tests for RBAC flows.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies"><li>Java 21</li><li>Spring Cloud</li><li>Kafka</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/quenzvezda/tokopaedi-ecommerce" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Backend</a>
+              <a href="https://github.com/quenzvezda/tokopaedi-frontend" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Frontend</a>
+            </div>
+          </article>
+
+          <!-- CRM -->
+          <article class="project reveal" data-order-net="8" data-order-fs="5">
+            <div class="project-top">
+              <span class="path"><span class="lang-dot"></span>client project</span>
+              <span class="badge live">live</span>
+            </div>
+            <h3>CRM System</h3>
+            <p class="tagline">Full-stack CRM for customer management, prospect tracking and sales workflows.</p>
+            <ul class="points">
+              <li>Customer and prospect pipeline with <strong>sales workflows</strong> and business reporting.</li>
+              <li><strong>AI-assisted recommendations</strong> using Apriori-based association analysis on sales data.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies"><li>Full-stack</li><li>Reporting</li><li>Association rules</li></ul>
+            <div class="project-links">
+              <a href="https://dodolgarutosu.serv00.net/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ext"/></svg>Live</a>
+            </div>
+          </article>
+
+          <!-- Batch Mover -->
+          <article class="project reveal" data-order-net="7" data-order-fs="9">
+            <div class="project-top">
+              <span class="path"><span class="lang-dot" style="--c:#dea584"></span>quenzvezda/Batch-Organize-Compress</span>
+              <span class="badge">release</span>
+            </div>
+            <h3>Batch Mover</h3>
+            <p class="tagline">Native Windows desktop app for batch file organization, renaming, media conversion and archive extraction.</p>
+            <ul class="points">
+              <li>One <strong>resumable job queue</strong>: pause, requeue, restore a saved queue or retry failures.</li>
+              <li>Extracts ZIP, 7z, RAR and multi-volume sets, with a local password vault for encrypted archives; video encoding via HandBrake presets.</li>
+              <li>Windows CI and releases with installer, portable build and <code>SHA256SUMS</code>.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies"><li>Rust</li><li>egui</li><li>Windows</li><li>GitHub Actions</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/quenzvezda/Batch-Organize-Compress" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+              <a href="https://github.com/quenzvezda/Batch-Organize-Compress/releases/latest" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-download"/></svg>Download</a>
+            </div>
+          </article>
+
+          <!-- OpenIDEA -->
+          <article class="project reveal" data-order-net="9" data-order-fs="8">
+            <div class="project-top">
+              <span class="path"><span class="lang-dot" style="--c:#cc6c1d"></span>l0ng-ai/openidea-plugins</span>
+              <span class="badge">merged</span>
+            </div>
+            <h3>OpenIDEA · Eclipse Dark Theme</h3>
+            <p class="tagline">Open-source contribution: an editor colour scheme ported from IntelliJ IDEA to OpenIDEA.</p>
+            <ul class="points">
+              <li>Mapped editor tokens and semantic colours, packaged as a <strong>signed plugin</strong> with documentation.</li>
+              <li>Tested across Java, C#, TypeScript, JavaScript, HTML, CSS and JSON with their language servers.</li>
+              <li><strong>Reviewed, approved and merged</strong> into the official OpenIDEA plugin registry.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies"><li>Open source</li><li>IDE plugin</li><li>Theming</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/l0ng-ai/openidea-plugins/pull/466" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pr"/></svg>Pull request</a>
+              <a href="https://github.com/quenzvezda/eclipse-dark-theme-openidea" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">02 / experience</p>
+            <h2 id="exp-title">Experience</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="job reveal">
+            <div class="when">Aug 2026 — Present<br><span class="now">● current</span></div>
+            <div>
+              <h3>Senior Software Engineer</h3>
+              <p class="org">PT. Bank Negara Indonesia (BNI)</p>
+              <ul>
+                <li data-only="net">Led the architectural design of a <strong>.NET 10</strong> regulatory transaction reporting platform on <strong>Red Hat OpenShift</strong> (Kubernetes), modernizing data processing and integration workflows for PPATK goAML reporting.</li>
+                <li data-only="fullstack">Led the architectural design of a full-stack regulatory transaction reporting platform using <strong>.NET 10 and Angular</strong> on <strong>Red Hat OpenShift</strong>, modernizing processing and reporting workflows for PPATK goAML.</li>
+                <li>Reduced batch processing time by <strong>~88%</strong>, from 94 to 11 minutes for 94,922 transactions, through Oracle data-retrieval optimization and parallel processing.</li>
+                <li>Optimized Oracle performance and storage, cutting projected storage needs by <strong>~100 GB</strong> over five years.</li>
+                <li>Designed an Oracle-backed batch orchestration architecture with persistent job queues, scheduling, deduplication, controlled parallelism, resumable execution and revision-based snapshots.</li>
+                <li>Resolved character-encoding issues affecting <strong>200,000+</strong> production records, restoring data integrity for downstream processing.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="when">Feb 2024 — Aug 2026</div>
+            <div>
+              <h3>Software Engineer</h3>
+              <p class="org">PT. Sirius Indonesia</p>
+              <ul>
+                <li data-only="net">Owned end-to-end backend architecture and delivery for enterprise ERP modules: domain modelling, implementation, testing, deployment support and production maintenance.</li>
+                <li data-only="fullstack">Owned end-to-end architecture and delivery for enterprise ERP modules across monolithic and microservice applications, covering domain modelling, front-end and back-end engineering, integration and production maintenance.</li>
+                <li>Cut recurring production incidents in accounting and inventory modules by <strong>~30%</strong> through root-cause analysis, refactoring, automated testing and CI/CD improvements.</li>
+                <li data-only="fullstack">Built enterprise front ends with <strong>Angular</strong> and <strong>Thymeleaf</strong> supporting complex financial workflows and integrated business operations.</li>
+                <li>Designed <strong>Kafka</strong>-based event-driven integrations across accounting, procurement, inventory, billing and reporting domains to reduce inter-service coupling.</li>
+                <li>Automated invoice processing end to end: validation, purchase-order matching, approvals, payment scheduling, journal entries and reconciliation.</li>
+                <li>Designed asynchronous job processing to move long-running workloads off synchronous API requests.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="when">Mar 2024 — Dec 2025</div>
+            <div>
+              <h3>Programmer</h3>
+              <p class="org">Freelance</p>
+              <ul>
+                <li>Delivered custom software for clients, including traffic-management systems, backend services, business applications and deployment automation.</li>
+                <li>Built server-side components and integrations for operational workflows and data processing.</li>
+                <li>Tuned web server configurations and analyzed performance bottlenecks to improve deployment stability and response time.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="when">Oct 2020 — Oct 2023</div>
+            <div>
+              <h3>Software Developer</h3>
+              <p class="org">Embedded Research Group</p>
+              <ul>
+                <li>Developed software for device-to-server communication, sensor processing and backend integration.</li>
+                <li data-only="net">Implemented communication components using TCP/IP, socket programming and near-real-time data transmission.</li>
+                <li>Worked with research teams to assess feasibility, define system architecture and deploy prototypes in real-world scenarios.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">03 / skills</p>
+            <h2 id="skills-title">Skills</h2>
+          </div>
+        </div>
+
+        <div class="skills">
+          <div class="skill-group reveal">
+            <h3><span>#</span> backend</h3>
+            <ul class="tags"><li>C#</li><li>.NET</li><li>ASP.NET Core</li><li>Java</li><li>Spring Boot</li><li>REST API design</li><li>gRPC</li><li>WebSocket</li><li>SignalR</li><li>EF Core</li><li>Hibernate</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span>#</span> frontend</h3>
+            <ul class="tags"><li>Angular</li><li>React</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Tailwind CSS</li><li>Bootstrap</li><li>jQuery</li><li>JSP</li><li>Thymeleaf</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span>#</span> architecture</h3>
+            <ul class="tags"><li>Domain-Driven Design</li><li>Clean Architecture</li><li>Distributed systems</li><li>Microservices</li><li>Modular monolith</li><li>Event-driven</li><li>CQRS</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span>#</span> processing &amp; integration</h3>
+            <ul class="tags"><li>Apache Kafka</li><li>Async processing</li><li>Batch orchestration</li><li>Concurrency</li><li>Parallel processing</li><li>Idempotency</li><li>Distributed caching</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span>#</span> data</h3>
+            <ul class="tags"><li>Oracle</li><li>PostgreSQL</li><li>TimescaleDB</li><li>MySQL</li><li>MariaDB</li><li>MongoDB</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span>#</span> security &amp; api</h3>
+            <ul class="tags"><li>OAuth 2.0</li><li>OpenID Connect</li><li>JWT</li><li>RBAC</li><li>API gateway</li><li>API versioning</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span>#</span> infrastructure &amp; devops</h3>
+            <ul class="tags"><li>Kubernetes</li><li>Red Hat OpenShift</li><li>Docker</li><li>Linux</li><li>Jenkins</li><li>GitHub Actions</li><li>OCI</li><li>AWS</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span>#</span> testing &amp; observability</h3>
+            <ul class="tags"><li>Integration testing</li><li>E2E testing</li><li>Playwright</li><li>Testcontainers</li><li>Structured logging</li><li>OpenTelemetry</li><li>Grafana</li></ul>
+          </div>
+        </div>
+
+        <div class="edu reveal" style="margin-top:16px">
+          <div>
+            <p class="mono" style="font-size:13px;color:var(--accent);margin:0 0 8px">education</p>
+            <h3>Universitas Komputer Indonesia</h3>
+            <p>Bachelor's degree, Computer Science</p>
+          </div>
+          <div class="meta">Sep 2019 — Oct 2023<br>GPA <b>3.72</b> / 4.00</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <div class="container">
+      <section class="contact reveal" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="mono" style="font-size:13px;color:var(--accent);margin:0 0 12px">04 / contact</p>
+          <h2 id="contact-title">Let's talk.</h2>
+          <p data-only="net">Open to senior backend and .NET engineering roles. Email is the fastest way to reach me; I'm happy to walk through any of these projects in detail.</p>
+          <p data-only="fullstack">Open to senior full-stack engineering roles. Email is the fastest way to reach me; I'm happy to walk through any of these projects in detail.</p>
+        </div>
+        <div class="contact-list">
+          <a href="mailto:ramaalmerfelix@gmail.com">
+            <svg aria-hidden="true"><use href="#i-mail"/></svg>
+            <div><div class="k">email</div><div class="v">ramaalmerfelix@gmail.com</div></div>
+          </a>
+          <a href="https://www.linkedin.com/in/ramaalmerfelix/" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-linkedin"/></svg>
+            <div><div class="k">linkedin</div><div class="v">in/ramaalmerfelix</div></div>
+          </a>
+          <a href="https://github.com/quenzvezda" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-github"/></svg>
+            <div><div class="k">github</div><div class="v">github.com/quenzvezda</div></div>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© <span data-year>2026</span> Rama Almer Felix</span>
+      <span>Plain HTML &amp; CSS · <a href="https://github.com/quenzvezda/quenzvezda.github.io" target="_blank" rel="noopener">source</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
