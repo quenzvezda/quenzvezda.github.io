@@ -346,3 +346,7 @@ a.badge { transition: color .15s, border-color .15s; }
 a.badge:hover { color: var(--accent); border-color: var(--accent-line); }
 .badge.pre { color: #d9a441; border-color: rgba(217, 164, 65, .35); background: rgba(217, 164, 65, .08); }
 :root[data-theme="light"] .badge.pre { color: #9a6a0c; }
+
+/* GitHub avatar over the "R" monogram; the letter shows if the image fails */
+.brand-mark { position: relative; overflow: hidden; }
+.brand-mark img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
