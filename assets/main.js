@@ -76,6 +76,49 @@
     revealEls.forEach(function (el) { el.classList.add("in"); });
   }
 
+  /* ---------- Latest release tags ---------- */
+  // Badges with data-release="owner/repo" show the newest published release
+  // (pre-releases included). The tag in the HTML is the fallback when the API
+  // is unreachable or rate-limited (60 requests/hour per visitor IP).
+  var RELEASE_TTL = 6 * 60 * 60 * 1000;
+
+  function applyRelease(badge, rel) {
+    badge.textContent = rel.tag;
+    if (rel.url) badge.href = rel.url;
+    badge.classList.toggle("pre", !!rel.pre);
+    var when = rel.date ? " · " + new Date(rel.date).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : "";
+    badge.title = (rel.pre ? "Latest pre-release" : "Latest release") + when;
+  }
+
+  document.querySelectorAll("[data-release]").forEach(function (badge) {
+    var repo = badge.getAttribute("data-release");
+    var key = "release:" + repo;
+    var cached = null;
+    try { cached = JSON.parse(localStorage.getItem(key) || "null"); } catch (e) { cached = null; }
+    if (cached && cached.tag) applyRelease(badge, cached);
+    if (cached && Date.now() - cached.at < RELEASE_TTL) return;
+    if (!window.fetch) return;
+
+    fetch("https://api.github.com/repos/" + repo + "/releases?per_page=5", {
+      headers: { Accept: "application/vnd.github+json" }
+    })
+      .then(function (res) { return res.ok ? res.json() : Promise.reject(res.status); })
+      .then(function (list) {
+        var latest = (list || []).filter(function (r) { return !r.draft; })[0];
+        if (!latest) return;
+        var rel = {
+          tag: latest.tag_name,
+          url: latest.html_url,
+          pre: latest.prerelease,
+          date: latest.published_at,
+          at: Date.now()
+        };
+        applyRelease(badge, rel);
+        try { localStorage.setItem(key, JSON.stringify(rel)); } catch (e) { /* storage unavailable */ }
+      })
+      .catch(function () { /* keep the cached or hard-coded tag */ });
+  });
+
   /* ---------- Footer year ---------- */
   var year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());

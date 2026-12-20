@@ -339,3 +339,10 @@ code {
   font: 500 .88em/1 var(--font-mono); padding: 2px 5px; border-radius: 5px;
   background: var(--bg-elev); border: 1px solid var(--border); color: var(--text-2);
 }
+
+/* Release badges (tag filled in from the GitHub API) */
+.badges { display: inline-flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; flex: none; }
+a.badge { transition: color .15s, border-color .15s; }
+a.badge:hover { color: var(--accent); border-color: var(--accent-line); }
+.badge.pre { color: #d9a441; border-color: rgba(217, 164, 65, .35); background: rgba(217, 164, 65, .08); }
+:root[data-theme="light"] .badge.pre { color: #9a6a0c; }
